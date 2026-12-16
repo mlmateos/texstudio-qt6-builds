@@ -2,37 +2,37 @@ Origin: mlmateos
 Label: TeXstudio Qt6 Builds
 Suite: stable
 Codename: stable
-Date: Fri, 20 Nov 2026 14:27:58 -0600
+Date: Tue, 15 Dec 2026 20:17:21 -0600
 Architectures: amd64
 Components: main
 Description: TeXstudio Qt6 Builds Repository (Stable)
 Acquire-By-Hash: no
-Date: Fri, 20 Nov 2026 20:27:58 +0000
+Date: Wed, 16 Dec 2026 02:17:21 +0000
 MD5Sum:
- 52fcdc1593adf860b2838026dec520db             2898 Release
+ 20b900780ccead34eb303c949d5fbbc6             2898 Release
  bf9054b2d208c3bd25dce3fabc192dba             1507 main/binary-amd64/Packages
  b2bb471d3cbf80ed3f98239d744b5e60              830 main/binary-amd64/Packages.gz
  7e543aeb95cf9a5ae879d1f31573b8b9               45 main/i18n/Translation-en.gz
- 88334fe24c7eb07ebe2525b31a4eab1c              144 main/icons-48x48.tar.gz
- 88334fe24c7eb07ebe2525b31a4eab1c              144 main/icons-64x64.tar.gz
+ fce4ce4bb89cc1fc90f45903d6fc6eeb              144 main/icons-48x48.tar.gz
+ fce4ce4bb89cc1fc90f45903d6fc6eeb              144 main/icons-64x64.tar.gz
 SHA1:
- 64267db4680eac5b743a5883c69d468c015a5a38             2898 Release
+ 4744b2a5b4f4e3d84d3702f76e9c51e5f59ac44b             2898 Release
  b19fb4acfe6a965119d60d76d684e52bfb6b2e51             1507 main/binary-amd64/Packages
  fbe8d0a1811af5c5a05de17d247ff7ed8d152104              830 main/binary-amd64/Packages.gz
  3842772ceb29757ec335e9694b4b82b625aa90bf               45 main/i18n/Translation-en.gz
- 6e6ce503f5fb5881e77fa1719004cc1206ef4c4c              144 main/icons-48x48.tar.gz
- 6e6ce503f5fb5881e77fa1719004cc1206ef4c4c              144 main/icons-64x64.tar.gz
+ 76bfeb6ada29a2f16f972c729d689b557ae71713              144 main/icons-48x48.tar.gz
+ 76bfeb6ada29a2f16f972c729d689b557ae71713              144 main/icons-64x64.tar.gz
 SHA256:
- ddd673f1ce6ae9118926b6e1c76bea2a7b3438030f6af264a3932130cdd9d1b3             2898 Release
+ b4e867e94ac223b5424c2901a344182dca11e7b73e89f2a492c15cd028097b50             2898 Release
  5703c4de25e1d66aeb8d909c06da7c2cdcedcbd29e757ac298e47f1d9a2cc44e             1507 main/binary-amd64/Packages
  c5c41f2e801ff62b26def46d131a68f13e0c7e938e91e41f4fff0a0427f3e3e4              830 main/binary-amd64/Packages.gz
  ae1f7858b28ea388f59c4e286ea0266af77d575f7f349047557a6c7ddc5e5f4a               45 main/i18n/Translation-en.gz
- 67ee439cba0a537d2c8d1f5edd4b4aef33a937d775f5d53af861ab22965b7bbe              144 main/icons-48x48.tar.gz
- 67ee439cba0a537d2c8d1f5edd4b4aef33a937d775f5d53af861ab22965b7bbe              144 main/icons-64x64.tar.gz
+ 271dc134623d57b53dfc3e365a7402a4ec4b00f48cf41a74b171e62daa208703              144 main/icons-48x48.tar.gz
+ 271dc134623d57b53dfc3e365a7402a4ec4b00f48cf41a74b171e62daa208703              144 main/icons-64x64.tar.gz
 SHA512:
- 2a7ae2d3fa6934fd404394bf433163187ce4f1aa069697d547372393523f8a4f009f36cae49086ab81e751b551f2950b6fd25654cd90edfbd5eb1472f139748d             2898 Release
+ e9a95c713a6f9b5367423f4b0d4bbf88009d02ab5d720c93a1e1c04be3563a4d54709bdd8fe1ee6e6f96d36cb7260ee8bdc5d1cd9cf1ace415084f0f97552241             2898 Release
  554e36db808a424d2370bd31408e4a88d0de392f31a496fe1b43bfc9b79f1c604e9f5d8e2528b5a686af2ff2b3523fabd2dbbef89439ac6600c9cd822a0272b8             1507 main/binary-amd64/Packages
  24bdc1d4de662f619f58788ff5b6b78f58e005d51e938475bd166d390cc9f4e35b054bde4c8b9bd6569d71938c8ee3be7c6775fa15915199b3f42ab69e0eb7b8              830 main/binary-amd64/Packages.gz
  467a7d989af19dee9e55be59b6d5d31d366843072f12bf0ec54e5b47043d303dc1d39126870e20eb79a37894edc5294be4157b2e5d57e284f06db57993aaed2c               45 main/i18n/Translation-en.gz
- 681ffdd0715832d7302cf8f8ba171793960674f113e1dae494a54e5a33943657c87a280ac17e78e59955173dc54bb2bf7caaf46d42911bc2b846788dfa4604af              144 main/icons-48x48.tar.gz
- 681ffdd0715832d7302cf8f8ba171793960674f113e1dae494a54e5a33943657c87a280ac17e78e59955173dc54bb2bf7caaf46d42911bc2b846788dfa4604af              144 main/icons-64x64.tar.gz
+ b52d1d7d872a421b7d6acd9f0e2ef3a0e78590307309aaf610c868de25c6c4886953d6393cea72e386d95f884ce9a57886c42cd874c2bcc6380e9ec403a43e26              144 main/icons-48x48.tar.gz
+ b52d1d7d872a421b7d6acd9f0e2ef3a0e78590307309aaf610c868de25c6c4886953d6393cea72e386d95f884ce9a57886c42cd874c2bcc6380e9ec403a43e26              144 main/icons-64x64.tar.gz
