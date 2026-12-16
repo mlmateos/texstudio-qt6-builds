@@ -127,10 +127,10 @@ Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libhunspell-1.7-0, libpoppler-qt6-
 Recommends: texlive-latex-base, texlive-binaries, texlive-latex-recommended
 Suggests: texlive-full, biber, latexmk
 Filename: pool/texstudio-4.9.11-alpha2-qt6-amd64.deb
-Size: 20068952
-MD5sum: b0d1f1accae640db3f7ee4883d39f0d5
-SHA1: a582007679a803efb221d4914656d60bea69a5e5
-SHA256: 54da9ccb518c20731630ae7963ab80a508d04eb27ef0cd0a90006fbbb95e130b
+Size: 20065520
+MD5sum: b4cc6dfaf8fde26e28b042970047b0a8
+SHA1: f5daf75271b07bc7960a33ce0631adcf951ff7dd
+SHA256: 15c42dfe7f92eb1238f6c0e591193ac043f2e85e09f6d46f5184b357c00bd28c
 Section: editors
 Priority: optional
 Homepage: https://www.texstudio.org/
