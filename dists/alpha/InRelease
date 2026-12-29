@@ -5,53 +5,53 @@ Origin: mlmateos
 Label: TeXstudio Qt6 Builds
 Suite: alpha
 Codename: alpha
-Date: Tue, 15 Dec 2026 20:20:32 -0600
+Date: Tue, 29 Dec 2026 08:21:16 -0600
 Architectures: amd64
 Components: main
 Description: TeXstudio Qt6 Builds Repository (Alpha)
 Acquire-By-Hash: no
-Date: Wed, 16 Dec 2026 02:20:32 +0000
+Date: Tue, 29 Dec 2026 14:21:16 +0000
 MD5Sum:
- fb6117bd96acbcdcae10e028244bd746             2895 Release
- 33bc01491dd7d34b6bcece213733de85            41530 main/binary-amd64/Packages
- 674dbdb48b52c4d3266930a3bb0770f8             4014 main/binary-amd64/Packages.gz
+ 7a5448c7d916f7312d4374e724f7dedb             2895 Release
+ 19f9baedf576aeec83ba1fdac6a8a8a6            43049 main/binary-amd64/Packages
+ 22e173812a010ce88986382cf6198f7f             4123 main/binary-amd64/Packages.gz
  41ecdaf9b481a229fc8e32f112145e55               53 main/i18n/Translation-en.gz
- 5d2f78e1c1e73756b3aba4f80d6d503b              144 main/icons-48x48.tar.gz
- 5d2f78e1c1e73756b3aba4f80d6d503b              144 main/icons-64x64.tar.gz
+ aa9f996a9ada25082e7ae6f4f51b1bea              144 main/icons-48x48.tar.gz
+ aa9f996a9ada25082e7ae6f4f51b1bea              144 main/icons-64x64.tar.gz
 SHA1:
- 7d4eb444c68e552798f6cd5377c83def37621675             2895 Release
- 3a1d3ed73590274dbb83cff01842f79d75c44622            41530 main/binary-amd64/Packages
- d11600152c696d0453936947e0a2dc7beeef10a5             4014 main/binary-amd64/Packages.gz
+ eb8aba062938675dfaf883c5bc3936782bab9fd7             2895 Release
+ 277ba70de6557a0c01ba21666162dc595ac4951c            43049 main/binary-amd64/Packages
+ 21643e0ccf4d9b1824d1ce3dfc9151feafc1a2c6             4123 main/binary-amd64/Packages.gz
  ea66cea3382e57b5e0b1e14d94d586279da04232               53 main/i18n/Translation-en.gz
- d98fee1a566384a3341a0879c30766fd5a8aa278              144 main/icons-48x48.tar.gz
- d98fee1a566384a3341a0879c30766fd5a8aa278              144 main/icons-64x64.tar.gz
+ 6f35e64caba59881d253ec2d2b6fd488ad1a24ee              144 main/icons-48x48.tar.gz
+ 6f35e64caba59881d253ec2d2b6fd488ad1a24ee              144 main/icons-64x64.tar.gz
 SHA256:
- 6d774bdc04f7a71f4ef620468bd5a37be7498659bce8085a3499098d9a09ee27             2895 Release
- 44b4e9af03633d2e203c9b7ed89541c28903c431c8c7658b9045c7a265dc0bcb            41530 main/binary-amd64/Packages
- 970863c3d4629c3634cebf25ebf05b32063738f6ea435e5d6f10a9ddb2bd848f             4014 main/binary-amd64/Packages.gz
+ 9c236647debb8b96944bb1fbb2a79ac2074834310e55e27f1ea897daaec2c922             2895 Release
+ d32836839ce64d25a7e49f4ed8611d69100850dc66460a75b74103a65667f232            43049 main/binary-amd64/Packages
+ a07e00f210bf14b69501abb11c505770f1b872ae0ce2692e65af540c35538c49             4123 main/binary-amd64/Packages.gz
  e846b4c3c0d43ba316b0169033f7805289350cede1b569c9f8eb59bce9d05991               53 main/i18n/Translation-en.gz
- 35b28882a30225b920c5c59f24ee5cf78391a7130db06f5f6047f397bed72ecb              144 main/icons-48x48.tar.gz
- 35b28882a30225b920c5c59f24ee5cf78391a7130db06f5f6047f397bed72ecb              144 main/icons-64x64.tar.gz
+ 8e1508a79816a4bbe09c9897e379de997a2f6c88f759f984f1061ce3d3a3515c              144 main/icons-48x48.tar.gz
+ 8e1508a79816a4bbe09c9897e379de997a2f6c88f759f984f1061ce3d3a3515c              144 main/icons-64x64.tar.gz
 SHA512:
- d9f786f2e2a479ed56f98b8d2c756e2525e4f13f8ce3cc53bda203980eb696ccf46861df7928c8b60d4b29f80944083a32ba2d89d68f998b6da6ce577eaeff34             2895 Release
- 5e9d326b8d991ea4df7147492e76653e8fcb5e2008b6dd7361b7e13933bfa4496ba453561eddbba18b8ffba7b381662f5f32e6f1b0eb2124aa903a175bd6a0fd            41530 main/binary-amd64/Packages
- 453a49d02a2acb732fe12e9d7b3d5dabf1e1261e0d2357064c24f3db0374ca7f471349c968c52ff0040608ef21c0d11dc0c6fcd28dd26310852b80b88e6728ec             4014 main/binary-amd64/Packages.gz
+ 77fd3ede34ec1e108aa68c964a2777f19e704f1dd0ec71e40546f01a3f565ebd6d3ba0e9f6bf6456b1bb60618bdda2ab00e7052bff26dc89026be6f668ee80b7             2895 Release
+ 34822bca7d28b7497712a14c6a283e1e03c5e754a13222979e23edab20ec020d251c89f53337e32c9a562215f5125602ecd95050aaf5d30d49b4fdf05b1fce1d            43049 main/binary-amd64/Packages
+ 0989eb7811e9b2c11d29472218b801e467a6bee0c4a3dbdde79d712ba94a99a25d456b89c0ff99ad150a1714e69e9ab043e7d7005f03986b355ed099361570ca             4123 main/binary-amd64/Packages.gz
  4ede8c17b4257b79bab5a10bf802861a54d55e63ed5f65c2d26f2a3e78224273ea26b21e01b1ca621d9643cd6e8431552a2577179151ca5d8b5c0fe206fa121a               53 main/i18n/Translation-en.gz
- 9a6b2fb96832f8b45b47a9d065f4d00e46383f4a43bc1be8103747eca26c193e82b5d3737acbf1b26ce7e82ba11262c09f4105c19840e48b74cc25dfca92e98e              144 main/icons-48x48.tar.gz
- 9a6b2fb96832f8b45b47a9d065f4d00e46383f4a43bc1be8103747eca26c193e82b5d3737acbf1b26ce7e82ba11262c09f4105c19840e48b74cc25dfca92e98e              144 main/icons-64x64.tar.gz
+ fadc580b81ac9eac721453d038be7cc3974e2f88b36640c52be385c512fcc24e1cb248f21dbdaddc1a7a4acae5f872ecfd861789970d5e9862f2777862221d6c              144 main/icons-48x48.tar.gz
+ fadc580b81ac9eac721453d038be7cc3974e2f88b36640c52be385c512fcc24e1cb248f21dbdaddc1a7a4acae5f872ecfd861789970d5e9862f2777862221d6c              144 main/icons-64x64.tar.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEfmmrpsk0rLg38D5/eDwSuedGMVQFAmsh9XAACgkQeDwSuedG
-MVTF0Q//cf9wasedSCe3Z/o7XnHKDN9o5t4hdwAgHHbhkyCVNq45Z73lep2ZtO5B
-4VGDcVYFnV4u3FplcTMTWSqv+wMxLnhhyIz0g43sxwzBBBUIk5D0UhBgdB46R0Ia
-YKghtUCxpGniDO2Ddp3RQBX195ts09BafuIZzPAihbSTtlgQPlrhRPQbRaxt5LYu
-qhB3yp2ediZ+jHI/QQP0197aL+kb+lqAE5GM4oeF9/x+j3CjqAE8IkOVV7T19sk1
-/2BwEvRrMrLEO8ocjvbNjrdVNZac+XlLI+6m02y6edcSP1aym3l42WLyuzPS/9kG
-gWEmZYK0r8f4qMMtUEQyOQodiOt7qEY+RZOYdCq15TeVASgxRgftK/mjUBDoJ0eo
-nIJIksPUHVYl4ouscEyYz+z+FpWFhfxhqCsfnfcgNKNn/+NuxACycdT4ZDi51zRm
-qyP/ZshaarhND25ovRPLVIUToN/R4c6u3rdapXnCUbud8PsR0veDC/7ShQ2A2NNF
-aSq/2sHEfre40XURI7OGsmKqUhlLMARVK5m5WDlqqDuQGtkpIyojD2ECnzitwfV3
-d6+tRBruftKvvGlAXgXGv1lC5i3X8jOODDG1fM7ICMJVdGM4oCbkrz8dLPMxPfO6
-ZSiDR/7uK4DIMy+KlyMHpyO3+45ck2tIU5/MapWkyFu5ZstBINQ=
-=OtVh
+iQIzBAEBCgAdFiEEfmmrpsk0rLg38D5/eDwSuedGMVQFAmszwd0ACgkQeDwSuedG
+MVR6Kg//S4rPTLJVOVjl+JXW76MImDK0Ysl9esyOx7e4H8fMIKcggKrW13XboOH/
+Cb0+WxN6PvNdcJGOAoq4hkOcWBwQdWPGy5RayK0oWTcC7p4dAVLu0TA9civlJBl0
+CO2O0uLNHapV889OPal4TOeVY7Egcx+6BpH7IjKcLdfSy7ipVFEjJI5BizbPn2Bk
+7/7jCMi2K95igAk49r62TZqMC9Z02NFy/JNXZKe4R/FbiJH9Aee+whsMv2vsnSfU
+EDo42PAev2ZlYy1Y4E3smEN+aHwhpWwfSYQfY0/OEKvB0JEbqpkCHE7jbI+5g81m
+5gyrsb9lvAGmfQ1ByMPElPZTLNDMHVZ0qAiJMQ3KhQcwjIpivJE3ZAjK0ZQ7SCp9
+9z/sgrT0gBWyDhTw7PZptguBgm5XUkwUmDtcRCxBUzrgBA3i/YEKnFZh2D9fhKtR
+M4gwKxfgJb2x2qbXecZbjAy/m02Cq03jJLC8oUyXMF+7VVNY8u54fgW1qe4gGS+9
+8gKw9HpHz+OjR4CKnIUIeukBUEf8+2kBJ5vrCf3VqomkfUPX+ya5OuVYVluhXpq7
+G2FapidaOge5E//2hwF7zj36ujbnBriZiqYrJh2/1ACfy0DX00y6Yxf49KuysKjv
+Y4ccfW141rRqKk30Fi3Reu8rpHXd6jbW2ZQ5LyQmMcifxC77dOI=
+=QUPN
 -----END PGP SIGNATURE-----
